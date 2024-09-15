@@ -1,0 +1,1 @@
+# Weryfikacje Dwuetapowe [$]
