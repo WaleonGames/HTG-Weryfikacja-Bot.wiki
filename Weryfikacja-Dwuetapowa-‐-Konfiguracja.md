@@ -14,10 +14,12 @@ Aby skonfigurować Weryfikację Dwuetapową z domyślnymi pytaniami, postępuj z
    - Zaznacz opcję „Weryfikacja Dwuetapowa” jako metodę weryfikacji, którą chcesz skonfigurować.
 
 4. **Wybierz Opcję Domyślnych Pytań**:
-   - Wybierz opcję „Domyślne Pytania” jeśli chcesz używać pytań ustawionych domyślnie. 
+   - Wybierz opcję „Domyślne Pytania”, jeśli chcesz używać pytań ustawionych domyślnie.
 
-4.1 **Wybierz Opcję Custom Pytań** [$](#): 
-   - Wybierz opcję "Custom Pytania" jeśli chcesz używać własne pytania
+5. **Uzupełnij Pola**:
+   - Wprowadź wymagane informacje:
+     - **Tytuł Etapu 1** - Tytuł wiadomości dla pierwszego etapu weryfikacji.
+     - **Opis Etapu 1** - Opis procesu dla pierwszego etapu.
 
-4.2 **Wybierz Opcję Baza Pytań** [$](#): 
-   - Wybierz opcję "Baza Pytania" jeśli chcesz wykorzystywać 
+6. **Gotowe**:
+   - Po uzupełnieniu wszystkich pól, zatwierdź konfigurację. Weryfikacja Dwuetapowa jest teraz skonfigurowana i gotowa do użycia na Twoim serwerze.
